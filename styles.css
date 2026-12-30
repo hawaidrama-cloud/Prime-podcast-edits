@@ -141,3 +141,12 @@ body{background:#171717;color:#fff}
 .portfolio-video-copy{padding:17px 8px 10px}.portfolio-video-copy h3{font:700 18px Manrope,sans-serif;margin:8px 0 4px}.portfolio-video-copy p{font-size:12px;color:#aaa;margin:0}
 .portfolio-footnote{font-size:11px;color:#888;margin-top:22px}
 @media(max-width:760px){.home-work-preview{grid-template-columns:1fr;gap:24px}.home-work-preview .video-placeholder{min-height:220px}.portfolio-grid{grid-template-columns:1fr}.portfolio-video-frame .video-placeholder{min-height:210px}}
+
+
+/* Embedded videos — play inside the Prime Podcast Edit website */
+.video-embed-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#080808;overflow:hidden;border:1px solid rgba(216,216,216,.18)}
+.site-video-embed{position:absolute;inset:0;width:100%;height:100%;border:0}
+.portfolio-video-frame .video-embed-wrap{border:0}
+.instagram-frame{display:flex;justify-content:center;align-items:flex-start;min-height:420px;background:#171717;overflow:hidden}
+.instagram-frame .instagram-media{margin:0 auto!important;min-width:0!important}
+@media(max-width:760px){.instagram-frame{min-height:420px}.home-work-preview .video-embed-wrap{width:100%}}
