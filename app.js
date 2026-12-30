@@ -36,3 +36,15 @@ document.addEventListener("DOMContentLoaded",()=>{
   },{threshold:.12,rootMargin:"0px 0px -35px 0px"});
   targets.forEach(el=>observer.observe(el));
 });
+
+
+/* Privacy-light page view counter: stores a random session token only, not visitor identity. */
+(() => {
+  const endpoint = 'https://ttjgcvzijqjkybyjxtxt.supabase.co/rest/v1/page_views';
+  const anonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR0amdjdnppanFqa3lieWp4dHh0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg1ODM5MzcsImV4cCI6MjExNDE1OTkzN30.rSNxtk5IuR6lxuAvV7gc00dScxLTxoNuBVAuku64Wv0';
+  try {
+    let sid = localStorage.getItem('ppe_analytics_session');
+    if (!sid) { sid = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2)); localStorage.setItem('ppe_analytics_session', sid); }
+    fetch(endpoint, {method:'POST',headers:{apikey:anonKey,Authorization:'Bearer '+anonKey,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({page_path:location.pathname,referrer:document.referrer||null,session_id:sid}),keepalive:true}).catch(()=>{});
+  } catch (_) {}
+})();
