@@ -124,3 +124,20 @@ body{background:#171717;color:#fff}
 .site-logo{display:block;width:clamp(150px,17vw,205px);height:auto;max-height:64px;object-fit:contain;object-position:left center}
 .footer .site-logo{width:clamp(160px,19vw,220px);max-height:70px}
 @media(max-width:700px){.site-logo{width:148px;max-height:52px}.footer .site-logo{width:170px}}
+
+
+/* Featured portfolio video layouts */
+.home-work-section{background:#1b1b1b;border-top:1px solid rgba(216,216,216,.12);border-bottom:1px solid rgba(216,216,216,.12)}
+.home-work-preview{display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:center;margin-top:34px}
+.video-placeholder{min-height:300px;aspect-ratio:16/9;background:radial-gradient(ellipse at 50% 40%,#383838 0%,#242424 52%,#1b1b1b 100%);border:1px solid rgba(216,216,216,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;gap:10px}
+.video-placeholder-mark{width:54px;height:54px;border:1px solid #d8d8d8;border-radius:50%;display:grid;place-items:center;padding-left:3px;color:#fff;font-size:17px;margin-bottom:7px}
+.video-placeholder>span,.portfolio-video-copy>span{font:700 9px Manrope,sans-serif;letter-spacing:.2em;color:#d8d8d8}
+.video-placeholder strong{font:700 18px Manrope,sans-serif;color:#fff}.video-placeholder small{max-width:330px;color:#aaa;font-size:11px}
+.home-work-copy h3{font:700 clamp(27px,3.5vw,43px)/1.18 Manrope,sans-serif;letter-spacing:-.04em;margin:18px 0}.home-work-copy p{font-size:13px;color:#b8b8b8;line-height:1.8;margin:0 0 25px}
+.work-more-link{text-align:center;margin-top:30px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
+.portfolio-video-card{background:linear-gradient(145deg,#292929,#202020);border:1px solid rgba(216,216,216,.15);padding:12px}
+.portfolio-video-frame .video-placeholder{min-height:230px;border:0;background:radial-gradient(ellipse at 50% 40%,#3a3a3a 0%,#252525 55%,#1a1a1a 100%)}
+.portfolio-video-copy{padding:17px 8px 10px}.portfolio-video-copy h3{font:700 18px Manrope,sans-serif;margin:8px 0 4px}.portfolio-video-copy p{font-size:12px;color:#aaa;margin:0}
+.portfolio-footnote{font-size:11px;color:#888;margin-top:22px}
+@media(max-width:760px){.home-work-preview{grid-template-columns:1fr;gap:24px}.home-work-preview .video-placeholder{min-height:220px}.portfolio-grid{grid-template-columns:1fr}.portfolio-video-frame .video-placeholder{min-height:210px}}
