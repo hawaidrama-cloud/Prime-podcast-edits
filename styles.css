@@ -119,3 +119,8 @@ body{background:#171717;color:#fff}
  .reveal[data-reveal-delay="3"]{transition-delay:.24s}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+/* Official uploaded Prime Podcast Edit logo */
+.site-logo{display:block;width:clamp(150px,17vw,205px);height:auto;max-height:64px;object-fit:contain;object-position:left center}
+.footer .site-logo{width:clamp(160px,19vw,220px);max-height:70px}
+@media(max-width:700px){.site-logo{width:148px;max-height:52px}.footer .site-logo{width:170px}}
