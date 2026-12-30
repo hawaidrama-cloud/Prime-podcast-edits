@@ -150,3 +150,22 @@ body{background:#171717;color:#fff}
 .instagram-frame{display:flex;justify-content:center;align-items:flex-start;min-height:420px;background:#171717;overflow:hidden}
 .instagram-frame .instagram-media{margin:0 auto!important;min-width:0!important}
 @media(max-width:760px){.instagram-frame{min-height:420px}.home-work-preview .video-embed-wrap{width:100%}}
+
+
+/* Circular brand mark treatment */
+.site-header .site-logo,
+.footer .site-logo{
+  width:58px;
+  height:58px;
+  max-height:none;
+  aspect-ratio:1;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.22);
+}
+@media(max-width:700px){
+  .site-header .site-logo{width:48px;height:48px}
+  .footer .site-logo{width:58px;height:58px}
+}
