@@ -152,20 +152,33 @@ body{background:#171717;color:#fff}
 @media(max-width:760px){.instagram-frame{min-height:420px}.home-work-preview .video-embed-wrap{width:100%}}
 
 
-/* Circular brand mark treatment */
+/* Circular logo treatment — preserve the complete logo artwork */
+.site-logo,
 .site-header .site-logo,
 .footer .site-logo{
+  display:block;
+  flex:0 0 auto;
   width:58px;
   height:58px;
-  max-height:none;
-  aspect-ratio:1;
+  max-width:58px;
+  max-height:58px;
+  aspect-ratio:1 / 1;
+  box-sizing:border-box;
   border-radius:50%;
-  object-fit:cover;
+  object-fit:contain;
   object-position:center;
+  padding:2px;
+  background:#fff;
+  border:1px solid rgba(255,255,255,.28);
   overflow:hidden;
-  border:1px solid rgba(255,255,255,.22);
 }
 @media(max-width:700px){
-  .site-header .site-logo{width:48px;height:48px}
-  .footer .site-logo{width:58px;height:58px}
+  .site-logo,
+  .site-header .site-logo,
+  .footer .site-logo{
+    width:48px;
+    height:48px;
+    max-width:48px;
+    max-height:48px;
+  }
 }
